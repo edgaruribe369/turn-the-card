@@ -1,0 +1,21 @@
+turn-the-card
+Copyright 2026 Edgar Uribe
+https://github.com/edgaruribe369/turn-the-card
+
+The programs are licensed under the Apache License, Version 2.0 (see the file LICENSE).
+The texts, figures, papers and result files are licensed under the Creative Commons Attribution 4.0 International License, https://creativecommons.org/licenses/by/4.0/
+
+The two tables and the school problems were made from the work of others and keep their licenses:
+
+tables/elements.csv: columns name, number and symbol of Periodic-Table-JSON by Bowserinator and contributors,
+https://github.com/Bowserinator/Periodic-Table-JSON, Creative Commons Attribution-ShareAlike 3.0 (https://creativecommons.org/licenses/by-sa/3.0/).
+We kept elements 1 to 118 and wrote their names in small letters. The table here is available under the same license.
+
+tables/countries.csv: columns name, capital, calling code and domain of "World countries in JSON, CSV, XML and YAML" by Mohammed Le Doze and contributors,
+https://github.com/mledoze/countries, Open Database License 1.0 (https://opendatacommons.org/licenses/odbl/1-0/).
+We kept independent countries with one capital. The table here is available under the same license.
+Contains information from the countries database, which is made available here under the Open Database License (ODbL).
+
+tables/school.json: 2,165 problems of GSM8K by Karl Cobbe and others, https://github.com/openai/grade-school-math, MIT License, Copyright (c) 2021 OpenAI.
+We kept the question, the final number and the count of calculations in the official solution.
+Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the "Software"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions: The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software. THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.

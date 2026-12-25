@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this, please cite it as below."
+type: software
+title: "turn-the-card: what a small language model can teach itself from memory"
+abstract: "A small language model knows many facts from one side only: it gives Poland's calling code, but not the country for the code. The program asks a model for everything it knows about elements and countries, keeps the answers it is sure of, turns them over and lets the model practice them. No right answer comes from outside. It also counts what the practice breaks: questions with two steps, which the model then stops answering halfway, and what the same practice does to math word problems."
+authors:
+  - family-names: Uribe
+    given-names: Edgar
+license: Apache-2.0
+date-released: 2026-12-25
+keywords:
+  - "large language models"
+  - "reversal curse"
+  - "self-training"
+  - "two-hop questions"
+  - "knowledge"

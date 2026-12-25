@@ -1,0 +1,194 @@
+country,capital,code,domain
+Afghanistan,Kabul,+93,.af
+Angola,Luanda,+244,.ao
+Albania,Tirana,+355,.al
+Andorra,Andorra la Vella,+376,.ad
+United Arab Emirates,Abu Dhabi,+971,.ae
+Argentina,Buenos Aires,+54,.ar
+Armenia,Yerevan,+374,.am
+Antigua and Barbuda,Saint John's,+1268,.ag
+Australia,Canberra,+61,.au
+Austria,Vienna,+43,.at
+Azerbaijan,Baku,+994,.az
+Burundi,Gitega,+257,.bi
+Belgium,Brussels,+32,.be
+Benin,Porto-Novo,+229,.bj
+Burkina Faso,Ouagadougou,+226,.bf
+Bangladesh,Dhaka,+880,.bd
+Bulgaria,Sofia,+359,.bg
+Bahrain,Manama,+973,.bh
+Bahamas,Nassau,+1242,.bs
+Bosnia and Herzegovina,Sarajevo,+387,.ba
+Belarus,Minsk,+375,.by
+Belize,Belmopan,+501,.bz
+Bolivia,Sucre,+591,.bo
+Brazil,Brasília,+55,.br
+Barbados,Bridgetown,+1246,.bb
+Brunei,Bandar Seri Begawan,+673,.bn
+Bhutan,Thimphu,+975,.bt
+Botswana,Gaborone,+267,.bw
+Central African Republic,Bangui,+236,.cf
+Canada,Ottawa,,.ca
+Switzerland,Bern,+41,.ch
+Chile,Santiago,+56,.cl
+China,Beijing,+86,.cn
+Ivory Coast,Yamoussoukro,+225,.ci
+Cameroon,Yaoundé,+237,.cm
+DR Congo,Kinshasa,+243,.cd
+Congo,Brazzaville,+242,.cg
+Colombia,Bogotá,+57,.co
+Comoros,Moroni,+269,.km
+Cape Verde,Praia,+238,.cv
+Costa Rica,San José,+506,.cr
+Cuba,Havana,+53,.cu
+Cyprus,Nicosia,+357,.cy
+Czechia,Prague,+420,.cz
+Germany,Berlin,+49,.de
+Djibouti,Djibouti,+253,.dj
+Dominica,Roseau,+1767,.dm
+Denmark,Copenhagen,+45,.dk
+Dominican Republic,Santo Domingo,,.do
+Algeria,Algiers,+213,.dz
+Ecuador,Quito,+593,.ec
+Egypt,Cairo,+20,.eg
+Eritrea,Asmara,+291,.er
+Spain,Madrid,+34,.es
+Estonia,Tallinn,+372,.ee
+Ethiopia,Addis Ababa,+251,.et
+Finland,Helsinki,+358,.fi
+Fiji,Suva,+679,.fj
+France,Paris,+33,.fr
+Micronesia,Palikir,+691,.fm
+Gabon,Libreville,+241,.ga
+United Kingdom,London,+44,.uk
+Georgia,Tbilisi,+995,.ge
+Ghana,Accra,+233,.gh
+Guinea,Conakry,+224,.gn
+Gambia,Banjul,+220,.gm
+Guinea-Bissau,Bissau,+245,.gw
+Equatorial Guinea,Ciudad de la Paz,+240,.gq
+Greece,Athens,+30,.gr
+Grenada,St. George's,+1473,.gd
+Guatemala,Guatemala City,+502,.gt
+Guyana,Georgetown,+592,.gy
+Honduras,Tegucigalpa,+504,.hn
+Croatia,Zagreb,+385,.hr
+Haiti,Port-au-Prince,+509,.ht
+Hungary,Budapest,+36,.hu
+Indonesia,Jakarta,+62,.id
+India,New Delhi,+91,.in
+Ireland,Dublin,+353,.ie
+Iran,Tehran,+98,.ir
+Iraq,Baghdad,+964,.iq
+Iceland,Reykjavik,+354,.is
+Israel,Jerusalem,+972,.il
+Italy,Rome,+39,.it
+Jamaica,Kingston,+1876,.jm
+Jordan,Amman,+962,.jo
+Japan,Tokyo,+81,.jp
+Kazakhstan,Astana,,.kz
+Kenya,Nairobi,+254,.ke
+Kyrgyzstan,Bishkek,+996,.kg
+Cambodia,Phnom Penh,+855,.kh
+Kiribati,South Tarawa,+686,.ki
+Saint Kitts and Nevis,Basseterre,+1869,.kn
+South Korea,Seoul,+82,.kr
+Kuwait,Kuwait City,+965,.kw
+Laos,Vientiane,+856,.la
+Lebanon,Beirut,+961,.lb
+Liberia,Monrovia,+231,.lr
+Libya,Tripoli,+218,.ly
+Saint Lucia,Castries,+1758,.lc
+Liechtenstein,Vaduz,+423,.li
+Sri Lanka,Colombo,+94,.lk
+Lesotho,Maseru,+266,.ls
+Lithuania,Vilnius,+370,.lt
+Luxembourg,Luxembourg,+352,.lu
+Latvia,Riga,+371,.lv
+Morocco,Rabat,+212,.ma
+Monaco,Monaco,+377,.mc
+Moldova,Chișinău,+373,.md
+Madagascar,Antananarivo,+261,.mg
+Maldives,Malé,+960,.mv
+Mexico,Mexico City,+52,.mx
+Marshall Islands,Majuro,+692,.mh
+North Macedonia,Skopje,+389,.mk
+Mali,Bamako,+223,.ml
+Malta,Valletta,+356,.mt
+Myanmar,Naypyidaw,+95,.mm
+Montenegro,Podgorica,+382,.me
+Mongolia,Ulan Bator,+976,.mn
+Mozambique,Maputo,+258,.mz
+Mauritania,Nouakchott,+222,.mr
+Mauritius,Port Louis,+230,.mu
+Malawi,Lilongwe,+265,.mw
+Malaysia,Kuala Lumpur,+60,.my
+Namibia,Windhoek,+264,.na
+Niger,Niamey,+227,.ne
+Nigeria,Abuja,+234,.ng
+Nicaragua,Managua,+505,.ni
+Netherlands,Amsterdam,+31,.nl
+Norway,Oslo,+47,.no
+Nepal,Kathmandu,+977,.np
+Nauru,Yaren,+674,.nr
+New Zealand,Wellington,+64,.nz
+Oman,Muscat,+968,.om
+Pakistan,Islamabad,+92,.pk
+Panama,Panama City,+507,.pa
+Peru,Lima,+51,.pe
+Philippines,Manila,+63,.ph
+Palau,Ngerulmud,+680,.pw
+Papua New Guinea,Port Moresby,+675,.pg
+Poland,Warsaw,+48,.pl
+North Korea,Pyongyang,+850,.kp
+Portugal,Lisbon,+351,.pt
+Paraguay,Asunción,+595,.py
+Qatar,Doha,+974,.qa
+Romania,Bucharest,+40,.ro
+Russia,Moscow,,.ru
+Rwanda,Kigali,+250,.rw
+Saudi Arabia,Riyadh,+966,.sa
+Sudan,Khartoum,+249,.sd
+Senegal,Dakar,+221,.sn
+Singapore,Singapore,+65,.sg
+Solomon Islands,Honiara,+677,.sb
+Sierra Leone,Freetown,+232,.sl
+El Salvador,San Salvador,+503,.sv
+San Marino,City of San Marino,+378,.sm
+Somalia,Mogadishu,+252,.so
+Serbia,Belgrade,+381,.rs
+South Sudan,Juba,+211,.ss
+São Tomé and Príncipe,São Tomé,+239,.st
+Suriname,Paramaribo,+597,.sr
+Slovakia,Bratislava,+421,.sk
+Slovenia,Ljubljana,+386,.si
+Sweden,Stockholm,+46,.se
+Eswatini,Lobamba,+268,.sz
+Seychelles,Victoria,+248,.sc
+Syria,Damascus,+963,.sy
+Chad,N'Djamena,+235,.td
+Togo,Lomé,+228,.tg
+Thailand,Bangkok,+66,.th
+Tajikistan,Dushanbe,+992,.tj
+Turkmenistan,Ashgabat,+993,.tm
+Timor-Leste,Dili,+670,.tl
+Tonga,Nuku'alofa,+676,.to
+Trinidad and Tobago,Port of Spain,+1868,.tt
+Tunisia,Tunis,+216,.tn
+Türkiye,Ankara,+90,.tr
+Tuvalu,Funafuti,+688,.tv
+Tanzania,Dodoma,+255,.tz
+Uganda,Kampala,+256,.ug
+Ukraine,Kyiv,+380,.ua
+Uruguay,Montevideo,+598,.uy
+United States,Washington D.C.,,.us
+Uzbekistan,Tashkent,+998,.uz
+Vatican City,Vatican City,,.va
+Saint Vincent and the Grenadines,Kingstown,+1784,.vc
+Venezuela,Caracas,+58,.ve
+Vietnam,Hanoi,+84,.vn
+Vanuatu,Port Vila,+678,.vu
+Samoa,Apia,+685,.ws
+Yemen,Sana'a,+967,.ye
+Zambia,Lusaka,+260,.zm
+Zimbabwe,Harare,+263,.zw
